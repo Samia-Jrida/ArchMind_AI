@@ -1,27 +1,76 @@
-# ArchMind AI
+<div align="center">
 
-Agent intelligent d'aide à la conception d'architecture logicielle.
+# 🧠 ArchMind AI
+
+**Agent intelligent d'aide à la conception d'architecture logicielle**
+
+*De la description d'un projet en langage naturel à une architecture justifiée, avec diagrammes et rapport.*
+
+![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-UI-FF4B4B?logo=streamlit&logoColor=white)
+![Ollama](https://img.shields.io/badge/LLM-Qwen%20·%20Ollama-000000?logo=ollama&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/ML-scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
+![MLflow](https://img.shields.io/badge/MLflow-tracking-0194E2?logo=mlflow&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-ready-2496ED?logo=docker&logoColor=white)
+![CI](https://img.shields.io/badge/CI-GitHub%20Actions-2088FF?logo=githubactions&logoColor=white)
+![Tests](https://img.shields.io/badge/tests-234%20passed-22c55e)
+
+<img src="docs/images/architecture.svg" alt="Architecture d'ArchMind AI" width="100%"/>
+
+</div>
+
+## 👥 Équipe
+
+| | Membre | Rôle dans le projet |
+|:---:|---|---|
+| 🔵 | **Membre 1 — Wissal Halimi** | Analyse des besoins par LLM (Qwen · Ollama), garde-fous anti-hallucination, datasets et classifieur ML d'exigences |
+| 🟣 | **Membre 2 — Samia Jrida** | Contrat de données (Pydantic), moteur d'architecture (règles, styles, composants, technologies), catalogue contrôlé, MLOps (MLflow, wheel, Docker, CI) |
+| 🩷 | **Membre 3 — Hajar Nabaoui** | Comparaison des solutions et validation, générateurs C4 / UML / rapport, interface Streamlit |
+
+**Encadrant :** M. Larhlimi Abderrahim
+
+## ✨ Fonctionnalités
 
 À partir d'une description de projet en langage naturel, ArchMind AI :
-1. extrait les besoins fonctionnels, non fonctionnels et les contraintes (LLM local Qwen via Ollama, avec garde-fous anti-hallucination) ;
-2. fait vérifier chaque besoin par un **classifieur de Machine Learning** entraîné sur des exigences réelles annotées (PROMISE, Promise+) ;
-3. propose un style architectural (monolithe, modular monolith, microservices) par règles pondérées, choisit les composants et les technologies dans un catalogue contrôlé ;
-4. compare les solutions selon des critères pondérés (coût, complexité, scalabilité, maintenabilité, disponibilité) et vérifie la cohérence du modèle ;
-5. génère les diagrammes **C4 Container**, **UML Component** et **UML Sequence** (Mermaid), en nombre demandé (« 3 diagrammes de séquence ») et à partir des scénarios explicitement décrits dans la demande (acteurs, fragments `alt`/`opt` pour les cas d'erreur), puis un rapport Markdown.
 
-## Installation
+1. **extrait les besoins** fonctionnels, non fonctionnels et les contraintes avec un LLM local (Qwen via Ollama), protégé par des garde-fous anti-hallucination, et pose des **questions de clarification** si la description est incomplète ;
+2. **fait vérifier chaque besoin** par un classifieur de Machine Learning entraîné sur des exigences réelles annotées (PROMISE, Promise+) ;
+3. **propose un style architectural** (monolithe, modular monolith, microservices) par règles pondérées, et choisit les composants et les technologies dans un catalogue contrôlé ;
+4. **compare les solutions** selon des critères pondérés (coût, complexité, scalabilité, maintenabilité, disponibilité) et vérifie la cohérence du modèle ;
+5. **estime l'effort** de développement (modèle de régression entraîné sur 787 projets réels) ;
+6. **génère les diagrammes** C4 Container, UML Component et UML Sequence (Mermaid), puis un **rapport Markdown** complet.
+
+## 📊 Résultats du Machine Learning
+
+| Modèle (Promise+, CV 10 folds) | Accuracy | F1 macro | F1 pondéré |
+|---|:---:|:---:|:---:|
+| Régression logistique | 75,2 % | 62,6 % | 76,3 % |
+| Random Forest | 76,6 % | 61,3 % | 76,2 % |
+| **SVM linéaire (déployé)** | **81,7 %** | **66,5 %** | **81,6 %** |
+
+En français : **90 %** pour fonctionnel / non fonctionnel, **72 %** sur 5 catégories, **42 %** sur 12 classes (validation croisée 5 folds).
+
+## 🚀 Démarrage rapide
+
+**Avec Docker** (application + LLM, sans installer Python) :
+```bash
+docker compose up --build
+```
+Puis ouvrir http://localhost:8501.
+
+**En local** (Python 3.11 et [Ollama](https://ollama.com) installés) :
 ```bash
 python -m venv .venv
 # Windows : .venv\Scripts\activate      Linux / Mac : source .venv/bin/activate
 pip install -r requirements.txt
 copy .env.example .env                  # Linux / Mac : cp .env.example .env
-ollama pull qwen3:1.7b                 # LLM local (voir docs/llm_setup.md)
+ollama pull qwen3:1.7b                  # ou qwen3-vl:4b-instruct (à indiquer dans .env)
 streamlit run app.py
-pytest
+pytest                                  # tests automatisés
 ```
 
-Les modèles ML entraînés sont fournis dans `models/`. Si le chargement affiche un avertissement de version
-de scikit-learn, ou si l'onglet « Modèle ML » indique que le modèle est indisponible, réentraînez-le (environ 1 minute) :
+Les modèles ML entraînés sont fournis dans `models/`. Si l'onglet « Modèle ML » indique que le modèle est
+indisponible (version de scikit-learn différente), réentraînez-le (environ 1 minute) :
 ```bash
 python -m src.ml.train --skip-baseline
 ```
@@ -29,6 +78,21 @@ python -m src.ml.train --skip-baseline
 > **Important** : lancez toujours l'application et les tests avec le Python du `.venv`
 > (`.venv\Scripts\python.exe`), pas le Python système — les versions de scikit-learn
 > doivent correspondre à celles des modèles picklés.
+
+## 🛠️ Stack technique
+
+| Domaine | Outils |
+|---|---|
+| Interface | Streamlit (thème personnalisé, modes client / dev) |
+| LLM | Qwen3 via Ollama (local, aucune donnée envoyée sur Internet) |
+| Machine Learning | scikit-learn : TF-IDF + SVM linéaire, Random Forest, Ridge |
+| Données | Pydantic (contrat de données), PROMISE / Promise+, datasets d'effort |
+| Diagrammes | Mermaid (C4, UML), rendu SVG via Kroki |
+| MLOps | MLflow, wheel Python, Docker / Compose, GitHub Actions |
+
+---
+
+# 📚 Documentation technique
 
 ## Estimation de l'effort
 
@@ -148,7 +212,7 @@ Le pipeline propose trois niveaux de génération, par ordre de priorité :
    acteurs humains (`actor Client`, `actor Livreur`…), messages sur les vrais
    composants du modèle (résolution par synonymes FR/EN), fragments `alt`/`opt`/`else`/`end`.
 2. **Chemins d'interactions réels** : les plus longues chaînes de relations du
-   grapde de composants (frontend → backend → db…).
+   graphe de composants (frontend → backend → db…).
 3. **Scénarios par besoin** : un diagramme centré sur chaque besoin couvert.
 
 Le nombre de diagrammes est détecté dans la description (« deux diagrammes UML de
@@ -197,17 +261,3 @@ Dockerfile, docker-compose.yml, .dockerignore   conteneurisation (app + Ollama +
 .github/workflows/ci.yml    intégration continue (tests, ML/MLflow, wheel, Docker)
 pyproject.toml              paquet Python (wheel)
 ```
-
-## Propriété des fichiers (ne modifier que les siens, sinon pull request)
-
-| Zone | Propriétaire |
-|------|--------------|
-| `src/services/`, `src/ml/classifier.py` | Membre 1 |
-| `src/core/`, `src/engine/architecture/`, `src/catalog/`, `src/generators/component_generator.py`, `data/`, `src/ml/` (données, taxonomie) | Membre 2 |
-| `src/engine/evaluation/`, `src/generators/` (c4, sequence, report, templates), `app.py`, `src/ml/train.py`, `models/`, `reports/` | Membre 3 |
-| `src/pipeline.py`, `docs/contracts.md`, `tests/fixtures/`, `tests/test_integration.py`, `requirements.txt`, `README.md` | Partagé (PR + 1 relecture) |
-
-## Règles Git
-- Branches : `m1/...`, `m2/...`, `m3/...` ; merge sur `main` chaque jour.
-- `schemas.py` est le contrat : toute modification est annoncée à l'équipe.
-- Développer avec `tests/fixtures/sample_model.json` en attendant les autres modules.

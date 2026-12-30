@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 760" width="1280" height="760" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#160f2e"/></linearGradient>
+ <linearGradient id="title" x1="0" x2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#c084fc"/></linearGradient>
+ <linearGradient id="flow" x1="0" x2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/></linearGradient>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+  <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity=".04"/></pattern>
+ <filter id="glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="6"/></filter>
+ <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+  <path d="M0 0L10 5L0 10z" fill="#c4b5fd"/></marker>
+</defs>
+<rect width="100%" height="100%" rx="22" fill="url(#bg)"/>
+<rect width="100%" height="100%" rx="22" fill="url(#grid)"/>
+<text x="640" y="66" text-anchor="middle" font-size="44" font-weight="800" fill="url(#title)">ArchMind AI</text>
+<text x="640" y="98" text-anchor="middle" font-size="17" fill="#cbd5e1">Agent intelligent de conception d'architecture logicielle — de la description en langage naturel à l'architecture justifiée</text>
+<rect x="40" y="140" width="1200" height="44" rx="22" fill="#0f172a" stroke="url(#flow)" stroke-width="1.5"/>
+<text x="640" y="168" text-anchor="middle" font-size="15" fill="#e2e8f0"><tspan font-weight="700" fill="#22d3ee">Entrée :</tspan> « Plateforme e-learning où les étudiants suivent des cours vidéo et passent des examens… »</text>
+<rect x="40" y="216" width="220" height="220" rx="16" fill="#22d3ee" opacity=".18" filter="url(#glow)"/>
+<rect x="40" y="216" width="220" height="220" rx="16" fill="#111827" fill-opacity=".92" stroke="#22d3ee" stroke-width="2"/>
+<rect x="40" y="216" width="220" height="6" rx="3" fill="#22d3ee"/>
+<circle cx="66" cy="250" r="14" fill="#22d3ee"/>
+<text x="66" y="255" text-anchor="middle" font-size="14" font-weight="800" fill="#0b1020">1</text>
+<text x="88" y="256" font-size="15" font-weight="700" fill="#f8fafc">Analyse des besoins</text>
+<text x="58" y="286" font-size="13" fill="#cbd5e1">LLM local Qwen · Ollama</text>
+<text x="58" y="307" font-size="13" fill="#cbd5e1">Besoins F / NF, contraintes</text>
+<text x="58" y="328" font-size="13" fill="#cbd5e1">Garde-fous anti-hallucination</text>
+<text x="58" y="349" font-size="13" fill="#cbd5e1">Questions de clarification</text>
+<rect x="58" y="402" width="184" height="22" rx="11" fill="#22d3ee" fill-opacity=".16" stroke="#22d3ee" stroke-opacity=".6"/>
+<text x="150.0" y="418" text-anchor="middle" font-size="12" font-weight="700" fill="#22d3ee">Membre 1 · Wissal</text>
+<line x1="262" y1="326.0" x2="283" y2="326.0" stroke="#c4b5fd" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="285" y="216" width="220" height="220" rx="16" fill="#22d3ee" opacity=".18" filter="url(#glow)"/>
+<rect x="285" y="216" width="220" height="220" rx="16" fill="#111827" fill-opacity=".92" stroke="#22d3ee" stroke-width="2"/>
+<rect x="285" y="216" width="220" height="6" rx="3" fill="#22d3ee"/>
+<circle cx="311" cy="250" r="14" fill="#22d3ee"/>
+<text x="311" y="255" text-anchor="middle" font-size="14" font-weight="800" fill="#0b1020">2</text>
+<text x="333" y="256" font-size="15" font-weight="700" fill="#f8fafc">Second avis ML</text>
+<text x="303" y="286" font-size="13" fill="#cbd5e1">TF-IDF + SVM linéaire</text>
+<text x="303" y="307" font-size="13" fill="#cbd5e1">Promise+ · 4 876 exigences</text>
+<text x="303" y="328" font-size="13" fill="#cbd5e1">F / NF : 90 %</text>
+<text x="303" y="349" font-size="13" fill="#cbd5e1">Seuil de confiance 0,60</text>
+<rect x="303" y="402" width="184" height="22" rx="11" fill="#22d3ee" fill-opacity=".16" stroke="#22d3ee" stroke-opacity=".6"/>
+<text x="395.0" y="418" text-anchor="middle" font-size="12" font-weight="700" fill="#22d3ee">Membre 1 · Wissal</text>
+<line x1="507" y1="326.0" x2="528" y2="326.0" stroke="#c4b5fd" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="530" y="216" width="220" height="220" rx="16" fill="#a78bfa" opacity=".18" filter="url(#glow)"/>
+<rect x="530" y="216" width="220" height="220" rx="16" fill="#111827" fill-opacity=".92" stroke="#a78bfa" stroke-width="2"/>
+<rect x="530" y="216" width="220" height="6" rx="3" fill="#a78bfa"/>
+<circle cx="556" cy="250" r="14" fill="#a78bfa"/>
+<text x="556" y="255" text-anchor="middle" font-size="14" font-weight="800" fill="#0b1020">3</text>
+<text x="578" y="256" font-size="15" font-weight="700" fill="#f8fafc">Moteur d'architecture</text>
+<text x="548" y="286" font-size="13" fill="#cbd5e1">10 règles pondérées</text>
+<text x="548" y="307" font-size="13" fill="#cbd5e1">Monolithe · Modular · Micro</text>
+<text x="548" y="328" font-size="13" fill="#cbd5e1">22 composants · 21 technos</text>
+<text x="548" y="349" font-size="13" fill="#cbd5e1">Catalogue contrôlé</text>
+<rect x="548" y="402" width="184" height="22" rx="11" fill="#a78bfa" fill-opacity=".16" stroke="#a78bfa" stroke-opacity=".6"/>
+<text x="640.0" y="418" text-anchor="middle" font-size="12" font-weight="700" fill="#a78bfa">Membre 2 · Samia</text>
+<line x1="752" y1="326.0" x2="773" y2="326.0" stroke="#c4b5fd" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="775" y="216" width="220" height="220" rx="16" fill="#f472b6" opacity=".18" filter="url(#glow)"/>
+<rect x="775" y="216" width="220" height="220" rx="16" fill="#111827" fill-opacity=".92" stroke="#f472b6" stroke-width="2"/>
+<rect x="775" y="216" width="220" height="6" rx="3" fill="#f472b6"/>
+<circle cx="801" cy="250" r="14" fill="#f472b6"/>
+<text x="801" y="255" text-anchor="middle" font-size="14" font-weight="800" fill="#0b1020">4</text>
+<text x="823" y="256" font-size="15" font-weight="700" fill="#f8fafc">Évaluation</text>
+<text x="793" y="286" font-size="13" fill="#cbd5e1">Comparateur 5 critères</text>
+<text x="793" y="307" font-size="13" fill="#cbd5e1">Coût · complexité · scalabilité</text>
+<text x="793" y="328" font-size="13" fill="#cbd5e1">Maintenabilité · disponibilité</text>
+<text x="793" y="349" font-size="13" fill="#cbd5e1">Validation de cohérence</text>
+<rect x="793" y="402" width="184" height="22" rx="11" fill="#f472b6" fill-opacity=".16" stroke="#f472b6" stroke-opacity=".6"/>
+<text x="885.0" y="418" text-anchor="middle" font-size="12" font-weight="700" fill="#f472b6">Membre 3 · Hajar</text>
+<line x1="997" y1="326.0" x2="1018" y2="326.0" stroke="#c4b5fd" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="1020" y="216" width="220" height="220" rx="16" fill="#f472b6" opacity=".18" filter="url(#glow)"/>
+<rect x="1020" y="216" width="220" height="220" rx="16" fill="#111827" fill-opacity=".92" stroke="#f472b6" stroke-width="2"/>
+<rect x="1020" y="216" width="220" height="6" rx="3" fill="#f472b6"/>
+<circle cx="1046" cy="250" r="14" fill="#f472b6"/>
+<text x="1046" y="255" text-anchor="middle" font-size="14" font-weight="800" fill="#0b1020">5</text>
+<text x="1068" y="256" font-size="15" font-weight="700" fill="#f8fafc">Génération</text>
+<text x="1038" y="286" font-size="13" fill="#cbd5e1">C4 Container · UML Component</text>
+<text x="1038" y="307" font-size="13" fill="#cbd5e1">UML Sequence (alt / opt)</text>
+<text x="1038" y="328" font-size="13" fill="#cbd5e1">Diagrammes Mermaid → SVG</text>
+<text x="1038" y="349" font-size="13" fill="#cbd5e1">Rapport Markdown complet</text>
+<rect x="1038" y="402" width="184" height="22" rx="11" fill="#f472b6" fill-opacity=".16" stroke="#f472b6" stroke-opacity=".6"/>
+<text x="1130.0" y="418" text-anchor="middle" font-size="12" font-weight="700" fill="#f472b6">Membre 3 · Hajar</text>
+<line x1="150.0" y1="186" x2="150.0" y2="212" stroke="#334155" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="395.0" y1="186" x2="395.0" y2="212" stroke="#334155" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="640.0" y1="186" x2="640.0" y2="212" stroke="#334155" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="885.0" y1="186" x2="885.0" y2="212" stroke="#334155" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="1130.0" y1="186" x2="1130.0" y2="212" stroke="#334155" stroke-width="1.5" stroke-dasharray="4 4"/>
+<rect x="40" y="462" width="1200" height="40" rx="12" fill="#a78bfa" fill-opacity=".12" stroke="#a78bfa" stroke-opacity=".7"/>
+<text x="640" y="488" text-anchor="middle" font-size="14" fill="#e9d5ff"><tspan font-weight="700">Contrat de données Pydantic</tspan> (schemas.py) — ProjectRequirements → ArchitectureModel → Rapport<tspan dx="14" fill="#a78bfa" font-weight="700">· Membre 2 · Samia</tspan></text>
+<rect x="40" y="526" width="380" height="168" rx="16" fill="#f472b6" opacity=".18" filter="url(#glow)"/>
+<rect x="40" y="526" width="380" height="168" rx="16" fill="#111827" fill-opacity=".92" stroke="#f472b6" stroke-width="2"/>
+<rect x="40" y="526" width="380" height="6" rx="3" fill="#f472b6"/>
+<text x="58" y="566" font-size="15" font-weight="700" fill="#f8fafc">Interface Streamlit</text>
+<text x="58" y="596" font-size="13" fill="#cbd5e1">6 onglets : besoins, architecture, diagrammes,</text>
+<text x="58" y="617" font-size="13" fill="#cbd5e1">rapport, modèle ML · mode client / dev</text>
+<text x="58" y="638" font-size="13" fill="#cbd5e1">Formulaire de clarification interactif</text>
+<rect x="58" y="660" width="344" height="22" rx="11" fill="#f472b6" fill-opacity=".16" stroke="#f472b6" stroke-opacity=".6"/>
+<text x="230.0" y="676" text-anchor="middle" font-size="12" font-weight="700" fill="#f472b6">Membre 3 · Hajar</text>
+<rect x="450" y="526" width="380" height="168" rx="16" fill="#22d3ee" opacity=".18" filter="url(#glow)"/>
+<rect x="450" y="526" width="380" height="168" rx="16" fill="#111827" fill-opacity=".92" stroke="#22d3ee" stroke-width="2"/>
+<rect x="450" y="526" width="380" height="6" rx="3" fill="#22d3ee"/>
+<text x="468" y="566" font-size="15" font-weight="700" fill="#f8fafc">Machine Learning supervisé</text>
+<text x="468" y="596" font-size="13" fill="#cbd5e1">Classification : 12 classes d'exigences</text>
+<text x="468" y="617" font-size="13" fill="#cbd5e1">Régression : estimation d'effort</text>
+<text x="468" y="638" font-size="13" fill="#cbd5e1">787 projets réels (China, Desharnais…)</text>
+<rect x="468" y="660" width="344" height="22" rx="11" fill="#22d3ee" fill-opacity=".16" stroke="#22d3ee" stroke-opacity=".6"/>
+<text x="640.0" y="676" text-anchor="middle" font-size="12" font-weight="700" fill="#22d3ee">Membre 1 · Wissal</text>
+<rect x="860" y="526" width="380" height="168" rx="16" fill="#a78bfa" opacity=".18" filter="url(#glow)"/>
+<rect x="860" y="526" width="380" height="168" rx="16" fill="#111827" fill-opacity=".92" stroke="#a78bfa" stroke-width="2"/>
+<rect x="860" y="526" width="380" height="6" rx="3" fill="#a78bfa"/>
+<text x="878" y="566" font-size="15" font-weight="700" fill="#f8fafc">MLOps &amp; déploiement</text>
+<text x="878" y="596" font-size="13" fill="#cbd5e1">MLflow : suivi des expériences</text>
+<text x="878" y="617" font-size="13" fill="#cbd5e1">Wheel Python · Docker + Compose</text>
+<text x="878" y="638" font-size="13" fill="#cbd5e1">CI GitHub Actions (tests, ML, image)</text>
+<rect x="878" y="660" width="344" height="22" rx="11" fill="#a78bfa" fill-opacity=".16" stroke="#a78bfa" stroke-opacity=".6"/>
+<text x="1050.0" y="676" text-anchor="middle" font-size="12" font-weight="700" fill="#a78bfa">Membre 2 · Samia</text>
+<text x="640" y="728" text-anchor="middle" font-size="14" fill="#94a3b8"><tspan font-weight="700" fill="#f472b6">Sortie :</tspan> architecture recommandée, composants, comparaison chiffrée, diagrammes C4 / UML et rapport téléchargeable</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpkY2QzYjQ4NS02NjEzLTQ2ZjgtOGVlMi1jOWVhYzM4ODBhM2UAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaMBW7NgLLgMeCRgf1jDy3/QAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDoyNTE5YjVkZS02YjIwLTQ2MGQtYjc4My0xZjIxYTM3NjIwMjFscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoXZeLs+hXZTWpEBjrYSzH9AAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg+d4SY2KMrfLmFE5XJFqP2xHEXMyvekGwm0Cg9CmqS/+kZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaBVTC4MKhGDA6/u/3Y0UY/QAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIOT668mZmokrGlr95k7oFUkOuzyCZmwe0fGQ7nULW6Y6ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GS7fZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmRjZDNiNDg1LTY2MTMtNDZmOC04ZWUyLWM5ZWFjMzg4MGEzZS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjg0ZjFmMDYxLTc0MmQtNGJhYi05Y2NmLWFkZGFkOTM3MTlkNnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCD53hJjYoyt8uYUTlckWo/bEcRczK96QbCbQKD0KapL/6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggo6YJCwMwOZA6p2zgZ1m9AwFjfNV+kXtLHkpzaS1+9OCiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggfPlwX9w+dRRlu0e1TezLa+7/XFPsqPJEbByj2kfPimF0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQMA8byh7dcpA8AB2qkxKwpLzvX8oxE0xPXeqN4r0a9GWd6h9Dcx2WaVVTINPRpVm7uyN70H53zyRsWxmoj2/t2I=</c2pa:manifest></metadata></svg>
